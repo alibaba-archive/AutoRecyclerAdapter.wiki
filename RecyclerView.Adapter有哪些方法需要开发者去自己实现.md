@@ -1,5 +1,3 @@
-## 1. 首先，RecyclerView.Adapter有哪些方法需要开发者去自己实现
-
 * getItemViewType方法，为Adapter区分多种Holder类型的标记。
 * onCreateViewHolder方法，为Adapter创建多种Holder对象。创建多种类型依赖getItemViewType方法。
 * onBindViewHolder方法，为Adapter的多种Holder对象设置数据。
